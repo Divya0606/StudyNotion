@@ -1,8 +1,8 @@
 services:
   api:
     build:
-      context: ./server
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: server/Dockerfile
     ports:
       - "4000:4000"
     env_file:

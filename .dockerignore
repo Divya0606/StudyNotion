@@ -1,0 +1,14 @@
+**/node_modules
+**/.git
+**/.env
+**/.env.*
+!**/.env.example
+**/npm-debug.log
+**/build
+**/coverage
+build-output.txt
+*.md
+.DS_Store
+src
+public
+.gitignore

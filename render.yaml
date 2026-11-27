@@ -4,4 +4,4 @@ services:
     runtime: docker
     plan: free
     dockerfilePath: ./server/Dockerfile
-    dockerContext: ./server
+    dockerContext: .
